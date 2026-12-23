@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Suas orações chegaram · Dona Lurdes</title>
+<style>
+@font-face { font-family: Lora; src: url(fontes/Lora.ttf); font-weight: 400 700; }
+@font-face { font-family: Lora; src: url(fontes/Lora-Italic.ttf); font-style: italic; font-weight: 400 700; }
+@font-face { font-family: Playfair; src: url(fontes/PlayfairDisplay.ttf); font-weight: 400 900; }
+:root { --vinho:#6e1f23; --ouro:#b8893c; --ouro2:#d9b46a; --azul:#1f3461; --papel:#fbf6ec; --papel2:#f3e9d6; --tinta:#2b2118; --suave:#6b5a48; --zap:#1fa855; }
+* { box-sizing: border-box; }
+body { margin:0; background: var(--papel); color: var(--tinta); font-family: Lora, Georgia, serif; font-size: 21px; line-height: 1.6; }
+h1, h2 { font-family: Playfair, Georgia, serif; color: var(--vinho); line-height: 1.2; text-wrap: balance; margin: 0 0 14px; }
+.topo { background: var(--azul); color: #f1e6cc; text-align: center; padding: 34px 22px 40px; }
+.topo h1 { color: #fbf1da; font-size: 36px; }
+.cruz { font-size: 34px; color: var(--ouro2); }
+.bloco { max-width: 640px; margin: 0 auto; padding: 34px 22px; }
+.passo { display:flex; gap: 16px; align-items: flex-start; background: #fffdf8; border: 1.5px solid var(--ouro2); border-radius: 16px; padding: 20px; margin-bottom: 18px; }
+.num { flex:none; width: 50px; height: 50px; border-radius: 50%; background: var(--vinho); color: #fff; font-family: Playfair; font-weight: 700; font-size: 26px; display:flex; align-items:center; justify-content:center; }
+.passo h2 { font-size: 24px; margin-bottom: 6px; }
+.passo p { margin: 0 0 10px; }
+.btn { display:block; text-align:center; text-decoration:none; color:#fff; font-weight:700; font-size: 22px; padding: 20px 16px; border-radius: 14px; margin-top: 8px; line-height: 1.25; }
+.btn small { display:block; font-weight: 400; font-size: 16px; opacity: .92; }
+.zap { background: var(--zap); box-shadow: 0 5px 0 #137a3c; }
+.area { background: var(--vinho); box-shadow: 0 5px 0 #4a1215; }
+.nota { font-size: 17px; color: var(--suave); }
+.carinho { text-align:center; font-family: Playfair; font-style: italic; font-size: 24px; color: var(--vinho); line-height: 1.45; }
+@media (max-width: 520px) { .passo { flex-direction: column; gap: 8px; padding: 18px 16px; } .num { width: 42px; height: 42px; font-size: 22px; } .bloco { padding: 26px 14px; } }
+.rodape { text-align:center; font-size: 15px; color: var(--suave); padding: 10px 22px 40px; }
+
+/* ===== público mais velho ===== */
+:root { --suave:#4a3b2c; --tinta:#1f1710; }
+body { font-size: 22px; line-height: 1.65; }
+.topo h1 { font-size: 38px; } .topo p { font-size: 22px; }
+.passo h2 { font-size: 26px; }
+.btn { font-size: 23px; padding: 22px 16px; min-height: 78px; letter-spacing: .3px; }
+.btn small { font-size: 17px; }
+.aviso-pix { background: #fff4d6; border: 2px solid var(--ouro2); border-radius: 14px; padding: 16px 18px; margin-bottom: 20px; font-size: 20px; }
+.dica-zap { font-size: 19px; margin-top: 14px !important; color: var(--tinta); }
+.nota { font-size: 19px; color: var(--tinta); }
+.carinho { font-style: normal; }
+.passo.ajuda { background: var(--papel2); }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="cruz">✝</div>
+  <h1>Pronto! As orações da Dona Lurdes já são suas</h1>
+  <p>Que bom que a senhora chegou até aqui. Siga os passos abaixo com calma, um de cada vez.</p>
+</header>
+
+<main class="bloco">
+  <div class="aviso-pix">Pagou no Pix? A confirmação pode levar alguns minutinhos. Pode seguir os passos com calma.</div>
+
+  <div class="passo"><div class="num">1</div><div>
+    <h2>Abra as suas orações</h2>
+    <p>Toque no botão vermelho. Se pedir, escreva o <b>mesmo e-mail</b> que a senhora usou na compra.</p>
+    <a class="btn area" href="https://members.kiwify.com/?club=dec6e98c-609d-4d7b-b118-abcf90f9f747">ABRIR AS MINHAS ORAÇÕES<small>livrinho + 15 áudios</small></a>
+  </div></div>
+
+  <div class="passo"><div class="num">2</div><div>
+    <h2>Guarde no seu WhatsApp</h2>
+    <p>Assim a senhora acha fácil depois. Toque no botão verde. O WhatsApp vai abrir.</p>
+    <a class="btn zap" id="zap" href="#">GUARDAR NO MEU WHATSAPP<small>o link já vai escrito</small></a>
+    <p class="dica-zap">Depois que abrir, procure <b>o seu próprio nome</b> na lista (às vezes aparece escrito “Você”) ou o nome de uma filha, e toque na setinha verde para enviar.</p>
+  </div></div>
+
+  <div class="passo"><div class="num">3</div><div>
+    <h2>Também chegou no seu e-mail</h2>
+    <p>Mandamos um e-mail com o assunto <b>“Acesso liberado”</b>. Se não achar, olhe nas pastas “Spam” ou “Promoções”.</p>
+  </div></div>
+
+  <div class="passo"><div class="num">4</div><div>
+    <h2>Comece pela oração de hoje</h2>
+    <p>Não precisa ler tudo. Abra o sumário e procure o momento que a senhora está vivendo. À noite, experimente ouvir um áudio deitada, de olhos fechados.</p>
+  </div></div>
+
+  <div class="passo ajuda"><div class="num">?</div><div>
+    <h2>Travou em alguma parte?</h2>
+    <p>Responda o e-mail da compra contando o que aconteceu, que a gente ajuda. Ou peça para alguém da família abrir junto com a senhora.</p>
+  </div></div>
+
+  <p class="carinho">“Senhor, cuida dessa pessoa hoje e sempre.<br>Que nunca falte o pão, e que nunca falte quem se importe com ela.”</p>
+</main>
+
+<footer class="rodape">Orações para os Dias Difíceis · canal <i>Quando Ninguém Viu</i></footer>
+
+<script>
+const area = document.querySelector('.area').href;
+const txt = "Minhas orações da Dona Lurdes (livrinho e áudios). Para abrir, toque aqui e entre com o meu e-mail da compra: " + area;
+document.getElementById('zap').href = "https://wa.me/?text=" + encodeURIComponent(txt);
+</script>
+</body>
+</html>
