@@ -181,13 +181,14 @@ h2 { margin-bottom: 30px; }
 <body>
 
 <header class="topo">
-  <p class="rotulo">Para quem assistiu à história da Dona Lurdes</p>
+  <p class="rotulo">Para quem assistiu às histórias da Dona Lurdes e da Dona Benedita</p>
   <h1>As orações que a Dona Lurdes rezava <em>nas noites em que o telefone não tocava</em></h1>
   <p class="sub">Num livrinho de letra grande e em áudio, na mesma voz calma que contou a história. Para a senhora ler ou ouvir deitada, antes de dormir.</p>
   <div class="livro"><img src="img/capa.jpg" alt="Capa do livrinho Orações para os Dias Difíceis"></div>
   <ul class="chips">
-    <li>104 páginas em letra grande</li>
-    <li>15 orações em áudio</li>
+    <li>109 páginas em letra grande</li>
+    <li>17 orações em áudio</li>
+    <li>Com as orações da Dona Benedita, da história de Natal</li>
     <li>R$ 19,90, uma vez só</li>
   </ul>
   <a class="btn" href="#preco">Quero as orações da Dona Lurdes<small>Livrinho + áudios por R$ 19,90</small></a>
@@ -208,7 +209,7 @@ h2 { margin-bottom: 30px; }
       </div>
     </div>
     <audio id="som" src="audio/amostra.mp3" preload="metadata"></audio>
-    <p class="dica">Aumente o volume do celular. No livrinho são 15 orações em áudio, todas nesta mesma voz.</p>
+    <p class="dica">Aumente o volume do celular. No livrinho são 17 orações em áudio, todas nesta mesma voz.</p>
   </div>
 </section>
 
@@ -234,10 +235,10 @@ h2 { margin-bottom: 30px; }
 
     <div class="item"><div class="ico">📖</div><div>
       <h3>O livrinho em letra grande</h3>
-      <p>104 páginas com letra grande, para ler sem forçar a vista, no celular, no tablet ou impresso. Cada oração começa numa página nova. Não precisa ler na ordem.</p></div></div>
+      <p>109 páginas com letra grande, para ler sem forçar a vista, no celular, no tablet ou impresso. Cada oração começa numa página nova. Não precisa ler na ordem.</p></div></div>
 
     <div class="item"><div class="ico">🎧</div><div>
-      <h3>15 orações em áudio, na voz da história</h3>
+      <h3>17 orações em áudio, na voz da história</h3>
       <p>A mesma voz calma que contou a história da Dona Lurdes, falando devagar, para ouvir deitada de olhos fechados. Cada oração é um áudio separado, e vem também um áudio só com todas em sequência (cerca de 23 minutos), para deixar tocando na hora de dormir.</p></div></div>
 
     <div class="item"><div class="ico">✝</div><div>
@@ -335,8 +336,9 @@ h2 { margin-bottom: 30px; }
     <h2>Tudo isso num pagamento só</h2>
     <div class="cartao">
       <ul>
-        <li>Livrinho digital de 104 páginas em letra grande</li>
-        <li>15 orações em áudio, na voz que contou a história</li>
+        <li>Livrinho digital de 109 páginas em letra grande</li>
+        <li>17 orações em áudio, na voz que contou a história</li>
+        <li>Novo: a bênção pelo nome de cada filho e neto e a oração do perdão, da Dona Benedita</li>
         <li>Um áudio com todas as orações em sequência, para a hora de dormir</li>
         <li>As 6 orações do caderninho azul</li>
         <li>9 capítulos, um para cada momento difícil</li>
@@ -380,7 +382,7 @@ h2 { margin-bottom: 30px; }
 
 <footer class="rodape">
   Orações para os Dias Difíceis · canal <i>Quando Ninguém Viu</i><br>
-  A Dona Lurdes é personagem de uma história. As orações são para todas.<br>
+  A Dona Lurdes e a Dona Benedita são personagens de histórias. As orações são para todas.<br>
   Se a tristeza estiver pesada demais, ligue para o CVV no 188. É de graça, dia e noite.
 </footer>
 
@@ -393,7 +395,7 @@ const PLAY = '<path d="M8 5v14l11-7z"/>', PAUSE = '<path d="M6 5h4v14H6zM14 5h4v
 play.onclick = () => { if (som.paused) { som.play(); } else { som.pause(); } };
 som.onplay = () => { ico.innerHTML = PAUSE; dur.textContent = 'tocando…'; };
 som.onpause = () => { ico.innerHTML = PLAY; dur.textContent = 'pausado · toque para continuar'; };
-som.onended = () => { ico.innerHTML = PLAY; dur.textContent = 'gostou? são 15 orações no livrinho'; };
+som.onended = () => { ico.innerHTML = PLAY; dur.textContent = 'gostou? são 17 orações no livrinho'; };
 som.ontimeupdate = () => { if (som.duration) prog.style.width = (100 * som.currentTime / som.duration) + '%'; };
 // barra de compra fixa aparece depois do topo, e some quando o quadro do preço está na tela
 const fixo = document.getElementById('fixo'), preco = document.getElementById('preco');
